@@ -12,6 +12,7 @@ AllCops:
     - bin/*
     - gemfiles/*
     - spec/dummy/**/*
+    - vendor/**/*
 
 Gemspec/RequireMFA:
   Enabled: false
