@@ -26,10 +26,9 @@ Use the project binstubs, never `bundle exec`.
 
 ### Testing across Rails versions
 
-Matrix defined in `Appraisals`, generated gemfiles in `gemfiles/` (`rails_7.2`, `rails_8.0`,
-`rails_8.1`). Lockfiles are not tracked.
+Matrix defined in `Appraisals`, generated gemfiles in `gemfiles/` (`rails_8.1`). Lockfiles are not tracked.
 
-- One Rails version: `BUNDLE_GEMFILE=gemfiles/rails_8.0.gemfile bin/rspec`
+- One Rails version: `BUNDLE_GEMFILE=gemfiles/rails_8.1.gemfile bin/rspec`
 - Regenerate after editing `Appraisals`: `bin/appraisal install`
 
 CI (`.github/workflows/ci.yml`) runs Rubocop once, then RSpec across Ruby 3.2–4.0 × the three

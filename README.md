@@ -5,7 +5,7 @@
 > This is the jbox-web fork of [harrison-broadbent/better_mailer_previews](https://github.com/harrison-broadbent/better_mailer_previews),
 > maintained for current Ruby and Rails versions. It is not published to RubyGems: install it from this repository.
 
-Requires Ruby >= 3.2 and Rails >= 7.2. Tested against Rails 7.2, 8.0 and 8.1.
+Requires Ruby >= 3.2 and Rails >= 7.2. Tested against Rails 8.1.
 
 Better Mailer Previews is a Ruby on Rails gem that **makes previewing all your ActionMailer email templates easier.**
 
