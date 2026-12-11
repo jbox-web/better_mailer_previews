@@ -33,6 +33,7 @@
 * An engine mounted at `/` no longer yields protocol-relative `//mailer/email` links
 * Engine views no longer depend on the host running with
   `config.action_controller.include_all_helpers = true`
+* Fix: freeze the version string so that a non-main Ractor can read it
 
 ### Changed
 
