@@ -31,8 +31,7 @@ Matrix defined in `Appraisals`, generated gemfiles in `gemfiles/` (`rails_8.1`).
 - One Rails version: `BUNDLE_GEMFILE=gemfiles/rails_8.1.gemfile bin/rspec`
 - Regenerate after editing `Appraisals`: `bin/appraisal install`
 
-CI (`.github/workflows/ci.yml`) runs Rubocop once, then RSpec across Ruby 3.2–4.1 × the three
-gemfiles.
+CI (`.github/workflows/ci.yml`) runs Rubocop once, then RSpec across Ruby 3.2–4.1 × Rails 8.1.
 
 `.ruby-version` is not tracked. If the shell resolves a Ruby the gems were not installed for,
 `bin/rspec` dies in `Bundler::Definition#materialize` with `GemNotFound` — that is an environment
